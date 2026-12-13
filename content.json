@@ -1,0 +1,779 @@
+{
+  "site": {
+    "name": "Faiza Nadeem",
+    "handle": "@thefaizaglam",
+    "alternateName": "thefaizaglam",
+    "url": "https://thefaizaglam.com",
+    "jobTitle": "Beauty and lifestyle content creator",
+    "location": "Long Island, New York, USA",
+    "email": "partnerships@thefaizaglam.com",
+    "tagline": "Creating meaningful content, one collaboration at a time.",
+    "ogImage": "/og-image.jpg",
+    "mediaKitPdf": "/media-kit/faiza-nadeem-media-kit.pdf",
+    "aiDisclosure": "Some portraits on this site are AI assisted editorial images created with Faiza's approval from her own photographs. They are not photographs of real events.",
+    "formSubject": "New collaboration enquiry from thefaizaglam.com"
+  },
+  "socials": [
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/thefaizaglam/"
+    },
+    {
+      "key": "tiktok",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@thefaizaglam"
+    },
+    {
+      "key": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@thefaizaglam"
+    },
+    {
+      "key": "medium",
+      "label": "Medium",
+      "url": "https://medium.com/@thefaizaglam"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Portfolio",
+      "href": "/portfolio/"
+    },
+    {
+      "label": "Brands",
+      "href": "/brands/"
+    },
+    {
+      "label": "Services",
+      "href": "/services/"
+    },
+    {
+      "label": "Media Kit",
+      "href": "/media-kit/"
+    }
+  ],
+  "images": {
+    "hero": {
+      "alt": "AI assisted editorial image of Faiza Nadeem in a champagne hijab and cream knit on an ivory backdrop"
+    },
+    "about": {
+      "alt": "AI assisted editorial image of Faiza Nadeem seated by a window in an ivory hijab and mocha cardigan"
+    },
+    "cover": {
+      "alt": "AI assisted editorial image of Faiza Nadeem in an espresso hijab and ivory blazer, arms crossed, on a mocha backdrop"
+    },
+    "beauty": {
+      "alt": "AI assisted editorial image of Faiza Nadeem in a burgundy satin hijab holding a nude lipstick"
+    },
+    "skincare": {
+      "alt": "AI assisted editorial image of Faiza Nadeem patting moisturizer onto her cheek in a travertine bathroom, white hijab"
+    },
+    "ugc": {
+      "alt": "AI assisted editorial image of Faiza Nadeem filming a product video at her desk in a dusty rose hijab"
+    },
+    "still": {
+      "alt": "Unbranded serum, cream jar and lipstick on travertine and ivory linen"
+    },
+    "texture": {
+      "alt": "Foundation and rose balm swatches with serum drops on warm stone"
+    },
+    "travel-1": {
+      "alt": "Faiza walking through a glass roofed shopping arcade"
+    },
+    "travel-2": {
+      "alt": "Faiza in a camel coat on a mountain viewing platform at sunset"
+    },
+    "travel-3": {
+      "alt": "Faiza standing on a white stone bridge beside a canal"
+    },
+    "travel-4": {
+      "alt": "Faiza seated on old stone steps near an iron gate"
+    },
+    "travel-5": {
+      "alt": "Faiza standing on a mountain terrace in a camel coat"
+    },
+    "reel-1": {
+      "alt": "Frame from the POV Foundation Application reel"
+    },
+    "reel-2": {
+      "alt": "Frame from the Mascara Tutorial reel"
+    },
+    "reel-3": {
+      "alt": "Frame from the Foundation and Blush reel"
+    },
+    "street": {
+      "alt": "AI assisted editorial image of Faiza Nadeem walking a brownstone street at golden hour in a camel trench and black hijab"
+    },
+    "cafe": {
+      "alt": "AI assisted editorial image of Faiza Nadeem laughing at a sunlit cafe window in an emerald hijab"
+    }
+  },
+  "home": {
+    "seo": {
+      "title": "Faiza Nadeem | Beauty, Skincare and Lifestyle Creator, New York",
+      "description": "Faiza Nadeem is a beauty, skincare and lifestyle content creator based on Long Island, New York, making reels, UGC and brand partnerships."
+    },
+    "eyebrow": "NEW YORK BASED · BEAUTY, LIFESTYLE & UGC CREATOR",
+    "h1": "Hi, I'm Faiza Nadeem.",
+    "sub": "Beauty, lifestyle and creative storytelling.",
+    "intro": "I create beauty, skincare and lifestyle content through honest storytelling, considered visuals and product led videos, so brands can reach people in a way that feels natural, polished and relatable.",
+    "ctaPrimary": {
+      "label": "View My Portfolio",
+      "href": "/portfolio/"
+    },
+    "ctaSecondary": {
+      "label": "Work With Me",
+      "href": "/work-with-me/"
+    },
+    "brandsLabel": "Selected brands",
+    "brandsIntro": "Brands I have worked with.",
+    "featuredLabel": "Featured work",
+    "featuredHeading": "Selected work",
+    "featuredCta": {
+      "label": "Explore Full Portfolio",
+      "href": "/portfolio/"
+    },
+    "meetLabel": "Meet Faiza",
+    "meetHeading": "Honest products, considered frames.",
+    "meetText": "I'm Faiza, a beauty and lifestyle creator based on Long Island, New York. I love discovering new products, sharing honest experiences and making content that helps people connect with the brands behind them.",
+    "meetCta": {
+      "label": "More About Me",
+      "href": "/about/"
+    },
+    "audienceLabel": "Audience snapshot",
+    "audienceHeading": "A look at the reach behind the work.",
+    "audienceCta": {
+      "label": "View Media Kit",
+      "href": "/media-kit/"
+    },
+    "servicesLabel": "Services",
+    "servicesHeading": "Ways we can work together.",
+    "servicesCta": {
+      "label": "See all services",
+      "href": "/services/"
+    },
+    "lifestyleLabel": "Lifestyle",
+    "lifestyleHeading": "Everyday style and travel, as I live it.",
+    "contactHeading": "Let's Create Something Beautiful Together.",
+    "contactText": "Tell me about your goals, your product and your timeline, and I will come back to you with how I would approach it.",
+    "contactCtaPrimary": {
+      "label": "Start a Collaboration",
+      "href": "/work-with-me/"
+    }
+  },
+  "stats": {
+    "period": "Instagram Insights · 30 days · September 2026",
+    "periodNote": "A snapshot of one 30 day period in September 2026, taken from Instagram Insights. It is not a current figure.",
+    "home": [
+      "followers",
+      "views",
+      "reached",
+      "interactions"
+    ],
+    "items": [
+      {
+        "key": "followers",
+        "value": "4,021",
+        "label": "Followers"
+      },
+      {
+        "key": "views",
+        "value": "4.15M",
+        "label": "Views"
+      },
+      {
+        "key": "reached",
+        "value": "3.06M",
+        "label": "Accounts reached"
+      },
+      {
+        "key": "interactions",
+        "value": "478K",
+        "label": "Interactions"
+      },
+      {
+        "key": "engaged",
+        "value": "375K",
+        "label": "Accounts engaged"
+      },
+      {
+        "key": "nonfollowers",
+        "value": "98.1%",
+        "label": "Of views from non followers"
+      }
+    ],
+    "audience": {
+      "age": null,
+      "location": null,
+      "gender": null
+    }
+  },
+  "brands": [
+    {
+      "name": "Estée Lauder",
+      "label": "Creator community",
+      "detail": "Community x Seen",
+      "verified": true
+    },
+    {
+      "name": "Dr. Ceuracle",
+      "label": "Brand collaboration",
+      "detail": "",
+      "verified": true
+    },
+    {
+      "name": "ISNTREE",
+      "label": "Brand collaboration",
+      "detail": "",
+      "verified": true
+    },
+    {
+      "name": "Huda Beauty",
+      "label": "",
+      "detail": "",
+      "verified": false
+    },
+    {
+      "name": "ISOI",
+      "label": "",
+      "detail": "",
+      "verified": false
+    },
+    {
+      "name": "VT Cosmetics",
+      "label": "",
+      "detail": "",
+      "verified": false
+    },
+    {
+      "name": "Celimax",
+      "label": "",
+      "detail": "",
+      "verified": false
+    },
+    {
+      "name": "Meebak Seoul",
+      "label": "",
+      "detail": "",
+      "verified": false
+    }
+  ],
+  "reels": [
+    {
+      "id": "DbRuPCegsML",
+      "title": "POV Foundation Application",
+      "views": "3.9M",
+      "category": "Beauty",
+      "format": "Instagram Reel",
+      "tags": [
+        "beauty"
+      ],
+      "cover": "reel-1",
+      "description": "A point of view foundation application, shot close and unhurried."
+    },
+    {
+      "id": "DbZeF68A8RU",
+      "title": "Mascara Tutorial",
+      "views": "1.2M",
+      "category": "Beauty",
+      "format": "Instagram Reel",
+      "tags": [
+        "beauty"
+      ],
+      "cover": "reel-2",
+      "description": "A step by step mascara application for an everyday look."
+    },
+    {
+      "id": "DbenRlyABHu",
+      "title": "Foundation and Blush",
+      "views": "130K",
+      "category": "Beauty",
+      "format": "Instagram Reel",
+      "tags": [
+        "beauty"
+      ],
+      "cover": "reel-3",
+      "description": "Foundation and blush layered for a soft, natural finish."
+    }
+  ],
+  "photos": [
+    {
+      "image": "travel-2",
+      "title": "Golden hour terrace",
+      "category": "Lifestyle",
+      "format": "Photography",
+      "tags": [
+        "lifestyle"
+      ],
+      "group": "lifestyle",
+      "description": "A camel coat and wide leg denim above the clouds."
+    },
+    {
+      "image": "travel-3",
+      "title": "Canal side afternoon",
+      "category": "Lifestyle",
+      "format": "Photography",
+      "tags": [
+        "lifestyle"
+      ],
+      "group": "lifestyle",
+      "description": "Layered modest style in bright daylight."
+    },
+    {
+      "image": "travel-1",
+      "title": "Arcade light",
+      "category": "Lifestyle",
+      "format": "Photography",
+      "tags": [
+        "lifestyle"
+      ],
+      "group": "lifestyle",
+      "description": "Neutral tones against a glass roofed arcade."
+    },
+    {
+      "image": "travel-4",
+      "title": "Stone steps",
+      "category": "Lifestyle",
+      "format": "Photography",
+      "tags": [
+        "lifestyle"
+      ],
+      "group": "lifestyle",
+      "description": "A quiet, everyday outfit on old stone steps."
+    },
+    {
+      "image": "travel-5",
+      "title": "Mountain terrace",
+      "category": "Lifestyle",
+      "format": "Photography",
+      "tags": [
+        "lifestyle"
+      ],
+      "group": "lifestyle",
+      "description": "A second frame from the same terrace, in motion."
+    },
+    {
+      "image": "still",
+      "title": "Editorial still",
+      "category": "Lifestyle",
+      "format": "Editorial still",
+      "tags": [
+        "lifestyle",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    },
+    {
+      "image": "texture",
+      "title": "Editorial texture",
+      "category": "Skincare",
+      "format": "Editorial still",
+      "tags": [
+        "skincare",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    },
+    {
+      "image": "beauty",
+      "title": "Evening glam",
+      "category": "Beauty",
+      "format": "Editorial portrait",
+      "tags": [
+        "beauty",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    },
+    {
+      "image": "skincare",
+      "title": "Morning skincare",
+      "category": "Skincare",
+      "format": "Editorial portrait",
+      "tags": [
+        "skincare",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    },
+    {
+      "image": "ugc",
+      "title": "Creator at work",
+      "category": "UGC",
+      "format": "Editorial portrait",
+      "tags": [
+        "ugc",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    },
+    {
+      "image": "street",
+      "title": "Golden hour street style",
+      "category": "Lifestyle",
+      "format": "Editorial portrait",
+      "tags": [
+        "lifestyle",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    },
+    {
+      "image": "cafe",
+      "title": "Cafe morning",
+      "category": "Lifestyle",
+      "format": "Editorial portrait",
+      "tags": [
+        "lifestyle",
+        "editorial"
+      ],
+      "group": "editorial",
+      "description": "AI assisted editorial image, not client work."
+    }
+  ],
+  "homePhotos": [
+    "travel-2",
+    "travel-3",
+    "travel-1"
+  ],
+  "mosaic": [
+    "travel-1",
+    "travel-2",
+    "travel-3",
+    "travel-4",
+    "travel-5"
+  ],
+  "services": [
+    {
+      "key": "reels",
+      "name": "Instagram Reels",
+      "path": "influencer",
+      "image": "beauty",
+      "short": "Dedicated reels, shot and edited by me and posted to my audience.",
+      "deliverables": [
+        "Dedicated reels",
+        "Product demonstrations",
+        "Tutorials",
+        "Reviews",
+        "Unboxings"
+      ]
+    },
+    {
+      "key": "stories",
+      "name": "Instagram Stories",
+      "path": "influencer",
+      "image": "skincare",
+      "short": "Story sequences that put your product in front of my audience with a direct route to it.",
+      "deliverables": [
+        "Product features",
+        "Story promotions",
+        "Product links",
+        "Brand announcements"
+      ]
+    },
+    {
+      "key": "ugc-video",
+      "name": "UGC Video",
+      "path": "ugc",
+      "image": "ugc",
+      "short": "Video made for your own channels. It is not posted on my accounts.",
+      "deliverables": [
+        "Demonstrations",
+        "Voiceovers",
+        "Testimonials in my own words",
+        "Unboxings",
+        "Ad creatives"
+      ]
+    },
+    {
+      "key": "ugc-photo",
+      "name": "UGC Photography",
+      "path": "ugc",
+      "image": "still",
+      "short": "Photography for your own channels, styled and lit to feel real and look polished.",
+      "deliverables": [
+        "Product photography",
+        "Lifestyle photography",
+        "Beauty and skincare photography",
+        "Flat lays"
+      ]
+    },
+    {
+      "key": "partnerships",
+      "name": "Brand Partnerships",
+      "path": "influencer",
+      "image": "cover",
+      "short": "Collaborations built around a shared story, from a single post to an ongoing relationship.",
+      "deliverables": [
+        "Paid collaborations",
+        "Sponsored content",
+        "Long term partnerships",
+        "Campaigns"
+      ]
+    },
+    {
+      "key": "events",
+      "name": "Events and Experiences",
+      "path": "influencer",
+      "image": "street",
+      "short": "Coverage and presence at beauty events, launches and brand experiences.",
+      "deliverables": [
+        "Beauty events",
+        "Brand launches",
+        "PR events",
+        "Event coverage"
+      ]
+    }
+  ],
+  "servicePaths": {
+    "influencer": {
+      "title": "Influencer collaboration",
+      "subtitle": "Posted to my audience",
+      "text": "Content created and published on my accounts, in my voice, for people who already follow and trust my recommendations."
+    },
+    "ugc": {
+      "title": "UGC production",
+      "subtitle": "Made for your channels",
+      "text": "Content created for you to use on your own channels and ads. Nothing is posted on my accounts."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About Faiza Nadeem | Beauty and Lifestyle Creator",
+      "description": "Meet Faiza Nadeem, a beauty and lifestyle content creator on Long Island, New York, known for honest storytelling and high quality visuals."
+    },
+    "label": "About",
+    "h1": "I'm Faiza, and I make beauty feel personal.",
+    "bio": [
+      "I'm Faiza, a beauty and lifestyle content creator based in the United States. I enjoy creating visually appealing, relatable content that combines beauty, skincare, everyday lifestyle and product storytelling.",
+      "I love discovering new products, sharing honest experiences and creating content that helps audiences connect with brands. My creative approach focuses on authentic storytelling, attention to detail and high quality visuals that make products stand out."
+    ],
+    "sections": [
+      {
+        "heading": "What I create",
+        "text": "Beauty and everyday makeup, skincare including Korean skincare, lifestyle, fashion and travel. I make short video, photography and UGC, so a brand can choose between reaching my audience and receiving content for its own channels."
+      },
+      {
+        "heading": "How I work",
+        "text": "I give honest recommendations, I pay attention to detail, and I put quality visuals first."
+      },
+      {
+        "heading": "Modest beauty and everyday style",
+        "text": "My style is modest, polished and easy to wear. I care about makeup that works in real life and looks natural on camera, and about showing it in a way that feels relatable."
+      }
+    ],
+    "ctaPrimary": {
+      "label": "Work With Me",
+      "href": "/work-with-me/"
+    },
+    "ctaSecondary": {
+      "label": "View My Portfolio",
+      "href": "/portfolio/"
+    }
+  },
+  "portfolio": {
+    "seo": {
+      "title": "Portfolio | Faiza Nadeem, Beauty and Lifestyle Creator",
+      "description": "Reels, photography and editorial work by Faiza Nadeem, a beauty, skincare and lifestyle creator in New York. Filter by beauty, skincare, UGC and lifestyle."
+    },
+    "label": "Portfolio",
+    "h1": "Selected work.",
+    "intro": "Reels from my Instagram and photography from my own camera roll. Choose a category to filter.",
+    "filters": [
+      {
+        "key": "all",
+        "label": "All Work"
+      },
+      {
+        "key": "beauty",
+        "label": "Beauty"
+      },
+      {
+        "key": "skincare",
+        "label": "Skincare"
+      },
+      {
+        "key": "ugc",
+        "label": "UGC"
+      },
+      {
+        "key": "lifestyle",
+        "label": "Lifestyle"
+      }
+    ],
+    "groups": {
+      "reels": "Reels",
+      "lifestyle": "Lifestyle photography",
+      "editorial": "Editorial portraits"
+    },
+    "editorialNote": "These are AI assisted editorial images created with my approval from my own photographs. They are not client work."
+  },
+  "brandsPage": {
+    "seo": {
+      "title": "Brands | Faiza Nadeem, Beauty and Lifestyle Creator",
+      "description": "Brands Faiza Nadeem has worked with, including Estée Lauder, Dr. Ceuracle and ISNTREE, and how she approaches beauty and lifestyle collaborations."
+    },
+    "label": "Brands",
+    "h1": "Brands I have worked with.",
+    "intro": "I work with beauty and skincare brands that I would genuinely recommend. Each collaboration starts with the product and what it means for the people I speak to, then I shape the content around that.",
+    "note": "I only list brands I have worked with.",
+    "experiencesLabel": "Lifestyle",
+    "experiencesHeading": "The world I shoot in.",
+    "experiencesText": "Travel and everyday style frames from my own camera roll. They show how I see and compose a scene, and they are lifestyle photography, not event coverage."
+  },
+  "servicesPage": {
+    "seo": {
+      "title": "Services | Faiza Nadeem, Reels, UGC and Partnerships",
+      "description": "Instagram Reels, Stories, UGC video and photography, brand partnerships and events with Faiza Nadeem, a beauty and lifestyle creator in New York."
+    },
+    "label": "Services",
+    "h1": "How I can help your brand.",
+    "intro": "Six ways to work together, in two clear paths. Choose the one that fits where you want the content to live.",
+    "pathsHeading": "Two paths",
+    "servicesHeading": "The six services",
+    "enquire": "Enquire",
+    "closing": "Not sure which fits? Tell me about your goals and I will suggest a route."
+  },
+  "mediaKit": {
+    "seo": {
+      "title": "Media Kit | Faiza Nadeem, Beauty and Lifestyle Creator",
+      "description": "The digital media kit for Faiza Nadeem: about, Instagram Insights from September 2026, selected work, services and contact."
+    },
+    "label": "Media kit",
+    "h1": "Digital media kit.",
+    "intro": "Everything a brand team needs in one place. A PDF version is available to download.",
+    "download": "Download Media Kit (PDF)",
+    "aboutHeading": "About",
+    "audienceHeading": "Audience snapshot",
+    "workHeading": "Selected work",
+    "servicesHeading": "Services",
+    "contactHeading": "Contact"
+  },
+  "workWithMe": {
+    "seo": {
+      "title": "Work With Me | Faiza Nadeem, Beauty and Lifestyle Creator",
+      "description": "Start a collaboration with Faiza Nadeem. Share your brand, goals and timeline for Instagram Reels, UGC, partnerships or events."
+    },
+    "label": "Work with me",
+    "h1": "Let's Create Something Beautiful Together.",
+    "intro": "Share a little about your brand, what you would like to make and when you need it. Share links to briefs or references in the description.",
+    "emailPrompt": "Prefer email?",
+    "successTitle": "Thank you, your message has been sent.",
+    "successText": "I will review it and reply to the business email you provided.",
+    "errorText": "Sorry, the form could not send your message. Please email me directly instead:",
+    "collabTypes": [
+      "Instagram Reel",
+      "Instagram Stories",
+      "UGC Video: No Posting",
+      "UGC Photography",
+      "Sponsored Campaign",
+      "Long-Term Partnership",
+      "Event Collaboration",
+      "Other"
+    ],
+    "serviceMap": {
+      "reels": "Instagram Reel",
+      "stories": "Instagram Stories",
+      "ugc-video": "UGC Video: No Posting",
+      "ugc-photo": "UGC Photography",
+      "partnerships": "Sponsored Campaign",
+      "events": "Event Collaboration"
+    },
+    "budgets": [
+      "Not decided yet",
+      "Gifted product only",
+      "Paid collaboration",
+      "Paid campaign with usage rights",
+      "I would like to discuss"
+    ],
+    "usage": [
+      "Organic only",
+      "Paid ads",
+      "Not sure"
+    ]
+  },
+  "privacy": {
+    "seo": {
+      "title": "Privacy Policy | Faiza Nadeem",
+      "description": "How thefaizaglam.com handles information you send through the collaboration form or by email."
+    },
+    "h1": "Privacy policy.",
+    "updated": "December 2026",
+    "sections": [
+      {
+        "heading": "What this site collects",
+        "text": "This is a static website. It does not use accounts, a database or advertising trackers. The only information I receive is what you choose to send me through the collaboration form or by email."
+      },
+      {
+        "heading": "The collaboration form",
+        "text": "When you submit the form, your answers are sent to me by email through a form delivery service called FormSubmit. I use the details you share, such as your name, brand, business email and project description, only to reply to your enquiry and to plan the work you ask about."
+      },
+      {
+        "heading": "Embedded content",
+        "text": "Instagram reels open in a window on request. Instagram then loads its own content and may set its own cookies, under its own privacy policy. Fonts are loaded from Google Fonts."
+      },
+      {
+        "heading": "Your choices",
+        "text": "You can ask me to delete the details you have sent by emailing partnerships@thefaizaglam.com. I do not sell your information."
+      },
+      {
+        "heading": "Contact",
+        "text": "Questions about this policy can be sent to partnerships@thefaizaglam.com."
+      }
+    ]
+  },
+  "terms": {
+    "seo": {
+      "title": "Terms of Use | Faiza Nadeem",
+      "description": "Terms for using thefaizaglam.com, including content ownership and how collaboration enquiries work."
+    },
+    "h1": "Terms of use.",
+    "updated": "December 2026",
+    "sections": [
+      {
+        "heading": "Using this site",
+        "text": "This website is provided for information about Faiza Nadeem and her creator services. Please use it lawfully and respectfully."
+      },
+      {
+        "heading": "Content and ownership",
+        "text": "The text, photography, video and design on this site belong to Faiza Nadeem or the relevant rights holder. Brand names shown belong to their owners and are mentioned only to describe work that has taken place. Please do not copy or reuse content without written permission."
+      },
+      {
+        "heading": "Enquiries are not agreements",
+        "text": "Sending the collaboration form or an email is an enquiry only. A collaboration is agreed only when scope, deliverables, usage rights and timing have been confirmed in writing by both sides."
+      },
+      {
+        "heading": "Metrics",
+        "text": "Audience figures are shown for the period stated beside them. They are a snapshot and may change."
+      },
+      {
+        "heading": "External links",
+        "text": "This site links to Instagram, TikTok, YouTube, Medium and other sites. I am not responsible for their content."
+      },
+      {
+        "heading": "Contact",
+        "text": "Questions about these terms can be sent to partnerships@thefaizaglam.com."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page not found | Faiza Nadeem",
+    "h1": "This page could not be found.",
+    "text": "It may have moved. Try the home page or the portfolio."
+  }
+}
