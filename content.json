@@ -10,7 +10,7 @@
   "tagline": "Creating meaningful content, one collaboration at a time.",
   "ogImage": "/og-image.jpg",
   "mediaKitPdf": "/media-kit/faiza-nadeem-media-kit.pdf",
-  "aiDisclosure": "The portrait in the header is an AI generated image. It is not a photograph of Faiza Nadeem. Every other picture of her on this site is a real photograph.",
+  "aiDisclosure": "Every photograph of Faiza on this site is a real photograph.",
   "formSubject": "New collaboration enquiry from thefaizaglam.com"
  },
  "socials": [
@@ -96,7 +96,7 @@
    "alt": "Faiza standing on a white stone bridge beside a canal"
   },
   "travel-4": {
-   "alt": "Faiza seated on old stone steps near an iron gate"
+   "alt": "Faiza Nadeem seated on stone steps in New York in a sweatshirt and denim"
   },
   "travel-5": {
    "alt": "Faiza standing on a mountain terrace in a camel coat"
@@ -127,6 +127,57 @@
   },
   "travel-9": {
    "alt": "Faiza and her family walking through Times Square at night. Her son's face is covered for privacy"
+  },
+  "r-DdFpJhTg9VN": {
+   "alt": "Cover frame from the reel Nose contour, step by step"
+  },
+  "r-DeiTduVgQDT": {
+   "alt": "Cover frame from the reel Five minute eye makeup"
+  },
+  "r-DglQ5b4ATRf": {
+   "alt": "Cover frame from the reel ISOI blemish care eye patches"
+  },
+  "r-DgtaNV7AHBf": {
+   "alt": "Cover frame from the reel Meebak camellia pore pads"
+  },
+  "r-DftDVW_AfqJ": {
+   "alt": "Cover frame from the reel Rice brightening routine"
+  },
+  "r-DdKwc68gBQE": {
+   "alt": "Cover frame from the reel VT Cosmetics pore mask"
+  },
+  "r-Dc4uOFMgVHo": {
+   "alt": "Cover frame from the reel ISNTREE cleansing duo"
+  },
+  "r-DeA14jNAuB3": {
+   "alt": "Cover frame from the reel Four step routine with VT Cosmetics"
+  },
+  "r-Dc95sCKAfYO": {
+   "alt": "Cover frame from the reel Estee Lauder Glimmer"
+  },
+  "r-Dd5GaoLABEL": {
+   "alt": "Cover frame from the reel Glossy lip oil demo"
+  },
+  "r-DdsQjc1ADvA": {
+   "alt": "Cover frame from the reel Blush in one swipe"
+  },
+  "r-Dd2hvVjxkY7": {
+   "alt": "Cover frame from the reel Primer and concealer duo"
+  },
+  "r-DboLi1-g6MB": {
+   "alt": "Cover frame from the reel Travel hand cream"
+  },
+  "r-Dg6RpIkALHG": {
+   "alt": "Cover frame from the reel CJ ONSTYLE beauty event"
+  },
+  "r-DgytNMfgKDs": {
+   "alt": "Cover frame from the reel Beauty unboxing"
+  },
+  "r-DgYgBLRgOEG": {
+   "alt": "Cover frame from the reel K beauty shopping, New York"
+  },
+  "r-DfyOdulgVVI": {
+   "alt": "Cover frame from the reel Beauty masterclass, New York"
   }
  },
  "home": {
@@ -134,10 +185,10 @@
    "title": "Faiza Nadeem | Beauty, Skincare and Lifestyle Creator, New York",
    "description": "Faiza Nadeem is a beauty, skincare and lifestyle content creator based on Long Island, New York, making reels, UGC and brand partnerships."
   },
-  "eyebrow": "NEW YORK BASED · BEAUTY, LIFESTYLE & UGC CREATOR",
-  "h1": "Hi, I'm Faiza Nadeem.",
-  "sub": "Beauty, lifestyle and creative storytelling.",
-  "intro": "I create beauty, skincare and lifestyle content through honest storytelling, considered visuals and product led videos, so brands can reach people in a way that feels natural, polished and relatable.",
+  "eyebrow": "New York based beauty, skincare and lifestyle creator",
+  "h1": "Beauty content that brands can actually use.",
+  "sub": "Faiza Nadeem",
+  "intro": "I make reels, UGC and photography for beauty and skincare brands. Honest, close up, and shot the way my audience already expects to see a product.",
   "ctaPrimary": {
    "label": "View My Portfolio",
    "href": "/portfolio/"
@@ -155,33 +206,46 @@
    "href": "/portfolio/"
   },
   "meetLabel": "Meet Faiza",
-  "meetHeading": "Honest products, considered frames.",
-  "meetText": "I'm Faiza, a beauty and lifestyle creator based on Long Island, New York. I love discovering new products, sharing honest experiences and making content that helps people connect with the brands behind them.",
+  "meetHeading": "Hi, I'm Faiza.",
+  "meetText": "I'm a beauty and lifestyle creator on Long Island, New York. I try products properly before I talk about them, which is why my audience trusts what I say. Brands get content that looks at home on their feed and on mine.",
   "meetCta": {
    "label": "More About Me",
    "href": "/about/"
   },
   "audienceLabel": "Audience snapshot",
-  "audienceHeading": "A look at the reach behind the work.",
+  "audienceHeading": "The reach behind the work.",
   "audienceCta": {
    "label": "View Media Kit",
    "href": "/media-kit/"
   },
   "servicesLabel": "Services",
-  "servicesHeading": "Ways we can work together.",
+  "servicesHeading": "How we can work together.",
   "servicesCta": {
    "label": "See all services",
    "href": "/services/"
   },
   "lifestyleLabel": "Lifestyle",
-  "lifestyleHeading": "Everyday style and travel, as I live it.",
+  "lifestyleHeading": "Off duty.",
   "contactHeading": "Let's Create Something Beautiful Together.",
   "contactText": "Tell me about your goals, your product and your timeline, and I will come back to you with how I would approach it.",
   "contactCtaPrimary": {
    "label": "Start a Collaboration",
    "href": "/work-with-me/"
   },
-  "meetImage": "travel-5"
+  "meetImage": "travel-5",
+  "heroImage": "travel-4",
+  "homeMosaic": [
+   "travel-6",
+   "travel-2",
+   "travel-9",
+   "travel-1"
+  ],
+  "homeReels": [
+   "DbRuPCegsML",
+   "DglQ5b4ATRf",
+   "Dc95sCKAfYO",
+   "Dg6RpIkALHG"
+  ]
  },
  "stats": {
   "period": "Instagram · followers today · views, reach and interactions from a 30 day period in September 2026",
@@ -297,7 +361,8 @@
     "beauty"
    ],
    "cover": "reel-1",
-   "description": "A point of view foundation application, shot close and unhurried."
+   "description": "A point of view foundation application, shot close and unhurried.",
+   "group": "beauty"
   },
   {
    "id": "DbZeF68A8RU",
@@ -309,7 +374,8 @@
     "beauty"
    ],
    "cover": "reel-2",
-   "description": "A step by step mascara application for an everyday look."
+   "description": "A step by step mascara application for an everyday look.",
+   "group": "beauty"
   },
   {
    "id": "DbenRlyABHu",
@@ -321,7 +387,246 @@
     "beauty"
    ],
    "cover": "reel-3",
-   "description": "Foundation and blush layered for a soft, natural finish."
+   "description": "Foundation and blush layered for a soft, natural finish.",
+   "group": "beauty"
+  },
+  {
+   "id": "DdFpJhTg9VN",
+   "title": "Nose contour, step by step",
+   "views": "",
+   "date": "September 2026",
+   "category": "Beauty",
+   "format": "Instagram Reel",
+   "tags": [
+    "beauty"
+   ],
+   "group": "beauty",
+   "cover": "r-DdFpJhTg9VN",
+   "description": "A short contour sequence for a more defined nose."
+  },
+  {
+   "id": "DeiTduVgQDT",
+   "title": "Five minute eye makeup",
+   "views": "",
+   "date": "October 2026",
+   "category": "Beauty",
+   "format": "Instagram Reel",
+   "tags": [
+    "beauty"
+   ],
+   "group": "beauty",
+   "cover": "r-DeiTduVgQDT",
+   "description": "A quick eye look for days with no time."
+  },
+  {
+   "id": "DglQ5b4ATRf",
+   "title": "ISOI blemish care eye patches",
+   "views": "",
+   "date": "December 2026",
+   "category": "Skincare",
+   "format": "Instagram Reel",
+   "tags": [
+    "skincare"
+   ],
+   "group": "skincare",
+   "cover": "r-DglQ5b4ATRf",
+   "description": "A slow, calm application of the eye and wrinkle patches."
+  },
+  {
+   "id": "DgtaNV7AHBf",
+   "title": "Meebak camellia pore pads",
+   "views": "",
+   "date": "December 2026",
+   "category": "Skincare",
+   "format": "Instagram Reel",
+   "tags": [
+    "skincare"
+   ],
+   "group": "skincare",
+   "cover": "r-DgtaNV7AHBf",
+   "description": "Pore care explained while I use the pads."
+  },
+  {
+   "id": "DftDVW_AfqJ",
+   "title": "Rice brightening routine",
+   "views": "",
+   "date": "November 2026",
+   "category": "Skincare",
+   "format": "Instagram Reel",
+   "tags": [
+    "skincare"
+   ],
+   "group": "skincare",
+   "cover": "r-DftDVW_AfqJ",
+   "description": "A short routine built around a rice and niacinamide cream."
+  },
+  {
+   "id": "DdKwc68gBQE",
+   "title": "VT Cosmetics pore mask",
+   "views": "",
+   "date": "September 2026",
+   "category": "Skincare",
+   "format": "Instagram Reel",
+   "tags": [
+    "skincare"
+   ],
+   "group": "skincare",
+   "cover": "r-DdKwc68gBQE",
+   "description": "A sheet mask moment, filmed close and unhurried."
+  },
+  {
+   "id": "Dc4uOFMgVHo",
+   "title": "ISNTREE cleansing duo",
+   "views": "",
+   "date": "September 2026",
+   "category": "Skincare",
+   "format": "Instagram Reel",
+   "tags": [
+    "skincare"
+   ],
+   "group": "skincare",
+   "cover": "r-Dc4uOFMgVHo",
+   "description": "A two step cleanse, first the milk cleanser and then the gel."
+  },
+  {
+   "id": "DeA14jNAuB3",
+   "title": "Four step routine with VT Cosmetics",
+   "views": "",
+   "date": "October 2026",
+   "category": "Skincare",
+   "format": "Instagram Reel",
+   "tags": [
+    "skincare"
+   ],
+   "group": "skincare",
+   "cover": "r-DeA14jNAuB3",
+   "description": "My full routine for clean, hydrated skin."
+  },
+  {
+   "id": "Dc95sCKAfYO",
+   "title": "Estee Lauder Glimmer",
+   "views": "",
+   "date": "September 2026",
+   "category": "UGC",
+   "format": "Instagram Reel",
+   "tags": [
+    "ugc"
+   ],
+   "group": "ugc",
+   "cover": "r-Dc95sCKAfYO",
+   "description": "A fragrance film shot for Estee Lauder's creator community."
+  },
+  {
+   "id": "Dd5GaoLABEL",
+   "title": "Glossy lip oil demo",
+   "views": "",
+   "date": "September 2026",
+   "category": "UGC",
+   "format": "Instagram Reel",
+   "tags": [
+    "ugc"
+   ],
+   "group": "ugc",
+   "cover": "r-Dd5GaoLABEL",
+   "description": "A product demonstration in close up, no voiceover."
+  },
+  {
+   "id": "DdsQjc1ADvA",
+   "title": "Blush in one swipe",
+   "views": "",
+   "date": "September 2026",
+   "category": "UGC",
+   "format": "Instagram Reel",
+   "tags": [
+    "ugc"
+   ],
+   "group": "ugc",
+   "cover": "r-DdsQjc1ADvA",
+   "description": "One product, one swipe, the result on camera."
+  },
+  {
+   "id": "Dd2hvVjxkY7",
+   "title": "Primer and concealer duo",
+   "views": "",
+   "date": "September 2026",
+   "category": "UGC",
+   "format": "Instagram Reel",
+   "tags": [
+    "ugc"
+   ],
+   "group": "ugc",
+   "cover": "r-Dd2hvVjxkY7",
+   "description": "A base routine showing how the two products sit together."
+  },
+  {
+   "id": "DboLi1-g6MB",
+   "title": "Travel hand cream",
+   "views": "",
+   "date": "August 2026",
+   "category": "UGC",
+   "format": "Instagram Reel",
+   "tags": [
+    "ugc"
+   ],
+   "group": "ugc",
+   "cover": "r-DboLi1-g6MB",
+   "description": "A short travel product moment filmed on the water in New York."
+  },
+  {
+   "id": "Dg6RpIkALHG",
+   "title": "CJ ONSTYLE beauty event",
+   "views": "",
+   "date": "December 2026",
+   "category": "Events",
+   "format": "Instagram Reel",
+   "tags": [
+    "events"
+   ],
+   "group": "events",
+   "cover": "r-Dg6RpIkALHG",
+   "description": "A haul filmed at the CJ ONSTYLE event in New York."
+  },
+  {
+   "id": "DgytNMfgKDs",
+   "title": "Beauty unboxing",
+   "views": "",
+   "date": "December 2026",
+   "category": "Events",
+   "format": "Instagram Reel",
+   "tags": [
+    "events"
+   ],
+   "group": "events",
+   "cover": "r-DgytNMfgKDs",
+   "description": "Opening a new release on camera, first reaction included."
+  },
+  {
+   "id": "DgYgBLRgOEG",
+   "title": "K beauty shopping, New York",
+   "views": "",
+   "date": "November 2026",
+   "category": "Events",
+   "format": "Instagram Reel",
+   "tags": [
+    "events"
+   ],
+   "group": "events",
+   "cover": "r-DgYgBLRgOEG",
+   "description": "Walking a Korean beauty store on Broadway and picking favourites."
+  },
+  {
+   "id": "DfyOdulgVVI",
+   "title": "Beauty masterclass, New York",
+   "views": "",
+   "date": "November 2026",
+   "category": "Events",
+   "format": "Instagram Reel",
+   "tags": [
+    "events"
+   ],
+   "group": "events",
+   "cover": "r-DfyOdulgVVI",
+   "description": "An evening at a makeup masterclass in the city."
   }
  ],
  "photos": [
@@ -454,7 +759,8 @@
     "Tutorials",
     "Reviews",
     "Unboxings"
-   ]
+   ],
+   "exampleGroup": "beauty"
   },
   {
    "key": "stories",
@@ -467,7 +773,8 @@
     "Story promotions",
     "Product links",
     "Brand announcements"
-   ]
+   ],
+   "exampleGroup": "beauty"
   },
   {
    "key": "ugc-video",
@@ -481,7 +788,8 @@
     "Testimonials in my own words",
     "Unboxings",
     "Ad creatives"
-   ]
+   ],
+   "exampleGroup": "ugc"
   },
   {
    "key": "ugc-photo",
@@ -494,7 +802,8 @@
     "Lifestyle photography",
     "Beauty and skincare photography",
     "Flat lays"
-   ]
+   ],
+   "exampleGroup": "ugc"
   },
   {
    "key": "partnerships",
@@ -507,7 +816,8 @@
     "Sponsored content",
     "Long term partnerships",
     "Campaigns"
-   ]
+   ],
+   "exampleGroup": "skincare"
   },
   {
    "key": "events",
@@ -520,7 +830,8 @@
     "Brand launches",
     "PR events",
     "Event coverage"
-   ]
+   ],
+   "exampleGroup": "events"
   }
  ],
  "servicePaths": {
@@ -577,7 +888,7 @@
   },
   "label": "Portfolio",
   "h1": "Selected work.",
-  "intro": "Reels from my Instagram and photography from my own camera roll. Choose a category to filter.",
+  "intro": "Twenty reels and nine photographs, all my own. Tap any cover to watch it here.",
   "filters": [
    {
     "key": "all",
@@ -596,14 +907,20 @@
     "label": "UGC"
    },
    {
+    "key": "events",
+    "label": "Events"
+   },
+   {
     "key": "lifestyle",
     "label": "Lifestyle"
    }
   ],
   "groups": {
-   "reels": "Reels",
-   "lifestyle": "Lifestyle photography",
-   "editorial": ""
+   "beauty": "Beauty",
+   "skincare": "Skincare",
+   "ugc": "UGC and product",
+   "events": "Events and hauls",
+   "lifestyle": "Lifestyle photography"
   },
   "editorialNote": ""
  },
@@ -631,7 +948,8 @@
   "pathsHeading": "Two paths",
   "servicesHeading": "The six services",
   "enquire": "Enquire",
-  "closing": "Not sure which fits? Tell me about your goals and I will suggest a route."
+  "closing": "Not sure which fits? Tell me about your goals and I will suggest a route.",
+  "exampleLabel": "See examples"
  },
  "mediaKit": {
   "seo": {
@@ -646,7 +964,34 @@
   "audienceHeading": "Audience snapshot",
   "workHeading": "Selected work",
   "servicesHeading": "Services",
-  "contactHeading": "Contact"
+  "contactHeading": "Contact",
+  "reels": [
+   "DbRuPCegsML",
+   "DbZeF68A8RU",
+   "DbenRlyABHu",
+   "Dc95sCKAfYO",
+   "DglQ5b4ATRf",
+   "Dg6RpIkALHG"
+  ],
+  "topHeading": "Best performing content",
+  "topNote": "View counts reported by Faiza from Instagram. Only reels with a confirmed figure are shown.",
+  "top": [
+   {
+    "label": "POV Foundation Application",
+    "value": 6900000,
+    "display": "6.9M"
+   },
+   {
+    "label": "Mascara Tutorial",
+    "value": 1200000,
+    "display": "1.2M"
+   },
+   {
+    "label": "Foundation and Blush",
+    "value": 130000,
+    "display": "130K"
+   }
+  ]
  },
  "workWithMe": {
   "seo": {

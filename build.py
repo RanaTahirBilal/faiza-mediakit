@@ -18,7 +18,8 @@ E = html.escape
 # ---------------------------------------------------------------- images
 IMG_NAMES = ["hero", "about", "beauty", "skincare", "ugc", "still", "texture", "cover",
              "travel-1", "travel-2", "travel-3", "travel-4", "travel-5",
-             "travel-6", "travel-7", "travel-8", "travel-9", "reel-1", "reel-2", "reel-3", "street", "cafe"]
+             "travel-6", "travel-7", "travel-8", "travel-9", "reel-1", "reel-2", "reel-3", "street", "cafe",
+             "r-DdFpJhTg9VN", "r-DeiTduVgQDT", "r-DglQ5b4ATRf", "r-DgtaNV7AHBf", "r-DftDVW_AfqJ", "r-DdKwc68gBQE", "r-Dc4uOFMgVHo", "r-DeA14jNAuB3", "r-Dc95sCKAfYO", "r-Dd5GaoLABEL", "r-DdsQjc1ADvA", "r-Dd2hvVjxkY7", "r-DboLi1-g6MB", "r-Dg6RpIkALHG", "r-DgytNMfgKDs", "r-DgYgBLRgOEG", "r-DfyOdulgVVI"]
 IMGINFO = {}
 
 
@@ -251,7 +252,7 @@ def write(path, content):
 # ---------------------------------------------------------------- components
 def reel_card(r, cls=""):
     cover = r["cover"]
-    meta = f'{r["views"]} views on Instagram'
+    meta = f'{r["views"]} views on Instagram' if r.get("views") else r.get("date", "Instagram Reel")
     return f'''<li class="work-item {cls}" data-tags="{" ".join(r["tags"])}">
   <button class="work-card reel-card" type="button" data-open data-kind="video" data-id="{r["id"]}"
     data-title="{E(r["title"], quote=True)}" data-meta="{E(r["category"] + " · " + r["format"] + " · " + meta, quote=True)}">
@@ -312,38 +313,44 @@ def person_ld():
 def page_home():
     h = C["home"]
     st = {s["key"]: s for s in C["stats"]["items"]}
-    brands = "".join(
-        f'<li class="brand"><p class="brand-name">{E(b["name"])}</p><p class="brand-label">{E(b["label"])}</p></li>'
-        for b in brands_verified())
-    reels = "".join(reel_card(r, "stagger-" + str(i)) for i, r in enumerate(C["reels"]))
+    def _mq(hidden=False):
+        aria = ' aria-hidden="true"' if hidden else ''
+        return "".join(
+            f'<li class="mq-item"{aria}><span class="mq-name">{E(x["name"])}</span>'
+            f'<span class="mq-label">{E(x["label"])}</span></li>'
+            for x in brands_verified())
+    brands = _mq() + _mq(True)
+    _pick = C["home"].get("homeReels")
+    _rs = [next(r for r in C["reels"] if r["id"] == i) for i in _pick] if _pick else C["reels"]
+    reels = "".join(reel_card(r, "stagger-" + str(i)) for i, r in enumerate(_rs))
     photos_by = {p["image"]: p for p in C["photos"]}
     photos = "".join(photo_card(photos_by[n], "stagger-" + str(i)) for i, n in enumerate(C["homePhotos"]))
     figs = "".join(stat_fig(st[k]) for k in C["stats"]["home"])
     svc = "".join(
         f'<li><a class="svc-row" href="/services/"><span class="svc-n">{i+1:02d}</span><span class="svc-name">{E(s["name"])}</span><span class="svc-arrow" aria-hidden="true">&rarr;</span></a></li>'
         for i, s in enumerate(C["services"]))
-    mos = "".join(f'<li class="m{i+1} reveal">{pic(n, "(min-width: 900px) 34vw, 46vw")}</li>' for i, n in enumerate(C["mosaic"]))
+    _mos = C["home"].get("homeMosaic") or C["mosaic"]
+    mos = "".join(f'<li class="hm{i+1} reveal">{pic(n, "(min-width: 900px) 24vw, 46vw")}</li>' for i, n in enumerate(_mos))
     body = f'''
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-head">
+<section class="hero hero-split">
+  <div class="wrap hero-grid2">
+    <div class="hero-col reveal">
       <p class="eyebrow">{E(h["eyebrow"])}</p>
-      <h1 class="display-xl">{E(h["h1"])}</h1>
-      <p class="hero-sub">{E(h["sub"])}</p>
-    </div>
-    <div class="hero-photo"><div class="photo-offset">{pic("hero", "(min-width: 900px) 52vw, 92vw", eager=True)}</div></div>
-    <div class="hero-body">
-      <p class="lede">{E(h["intro"])}</p>
+      <h1 class="display-hero">{E(h["h1"])}</h1>
+      <p class="lede hero-lede">{E(h["intro"])}</p>
       <div class="btn-row">{link_btn(h["ctaPrimary"], "primary")}{link_btn(h["ctaSecondary"], "ghost")}</div>
-      <ul class="socials socials-inline"><li><a href="{C["socials"][0]["url"]}" rel="me noopener" target="_blank">Instagram</a></li><li><a href="{C["socials"][1]["url"]}" rel="me noopener" target="_blank">TikTok</a></li></ul>
+      <ul class="socials socials-inline"><li><a href="{C["socials"][0]["url"]}" rel="me noopener" target="_blank">Instagram</a></li><li><a href="{C["socials"][1]["url"]}" rel="me noopener" target="_blank">TikTok</a></li><li><a href="{C["socials"][2]["url"]}" rel="me noopener" target="_blank">YouTube</a></li></ul>
     </div>
+    <div class="hero-shot reveal">{pic(h.get("heroImage", "hero"), "(min-width: 900px) 44vw, 92vw", eager=True)}</div>
   </div>
 </section>
 
 <section class="brands-strip" aria-labelledby="brands-h">
   <div class="wrap">
     <div class="strip-head"><h2 id="brands-h" class="eyebrow">{E(h["brandsLabel"])}</h2><p class="strip-note">{E(h["brandsIntro"])}</p></div>
-    <ul class="brand-row">{brands}</ul>
+  </div>
+  <div class="marquee" tabindex="0" role="region" aria-label="Brands Faiza Nadeem has worked with">
+    <ul class="mq-track">{brands}</ul>
   </div>
 </section>
 
@@ -353,8 +360,7 @@ def page_home():
       <div><p class="eyebrow">{E(h["featuredLabel"])}</p><h2 id="work-h" class="display-lg">{E(h["featuredHeading"])}</h2></div>
       {text_link(h["featuredCta"])}
     </div>
-    <ul class="work-grid work-grid-3 reveal">{reels}</ul>
-    <ul class="work-grid work-grid-3 work-grid-photos reveal">{photos}</ul>
+    <ul class="work-grid work-grid-4 reveal">{reels}</ul>
   </div>
 </section>
 
@@ -398,7 +404,7 @@ def page_home():
     <div class="section-head reveal">
       <div><p class="eyebrow">{E(h["lifestyleLabel"])}</p><h2 id="life-h" class="display-lg">{E(h["lifestyleHeading"])}</h2></div>
     </div>
-    <ul class="mosaic">{mos}</ul>
+    <ul class="homestrip">{mos}</ul>
   </div>
 </section>
 
@@ -487,22 +493,26 @@ def page_portfolio():
     filt = "".join(
         f'<button type="button" class="chip" data-filter="{f["key"]}" aria-pressed="{"true" if f["key"] == "all" else "false"}">{E(f["label"])}</button>'
         for f in p["filters"])
-    reels = "".join(reel_card(r) for r in C["reels"])
-    life = "".join(photo_card(x) for x in C["photos"] if x["group"] == "lifestyle")
-    edit = "".join(photo_card(x) for x in C["photos"] if x["group"] == "editorial")
     g = p["groups"]
-    editorial_block = ("" if not edit else
-        f'<div class="pf-group" data-group="editorial"><h2 class="display-sm group-h">{E(g["editorial"])}</h2>'
-        f'<p class="group-note">{E(p["editorialNote"])}</p><ul class="work-grid work-grid-3">{edit}</ul></div>')
+    blocks = ""
+    for key, label in g.items():
+        if key == "lifestyle":
+            items = "".join(photo_card(x) for x in C["photos"] if x["group"] == "lifestyle")
+        else:
+            items = "".join(reel_card(r) for r in C["reels"] if r.get("group") == key)
+        if not items:
+            continue
+        blocks += (f'<div class="pf-group" data-group="{key}"><h2 class="display-sm group-h">{E(label)}</h2>'
+                   f'<ul class="work-grid work-grid-4">{items}</ul></div>')
+    groups_html = blocks
+
     body = f'''
 {inner_head(p["label"], p["h1"], p["intro"], breadcrumb_html(trail))}
 <section class="section tight" data-gallery>
   <div class="wrap">
     <div class="filters" role="group" aria-label="Filter work">{filt}</div>
     <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
-    <div class="pf-group" data-group="reels"><h2 class="display-sm group-h">{E(g["reels"])}</h2><ul class="work-grid work-grid-3">{reels}</ul></div>
-    <div class="pf-group" data-group="lifestyle"><h2 class="display-sm group-h">{E(g["lifestyle"])}</h2><ul class="work-grid work-grid-3">{life}</ul></div>
-    {editorial_block}
+    {groups_html}
   </div>
 </section>
 {contact_band(C["home"]["contactHeading"], C["home"]["contactText"], C["home"]["contactCtaPrimary"])}
@@ -561,7 +571,7 @@ def page_services():
     <h3 class="display-md">{E(x["name"])}</h3>
     <p class="lede">{E(x["short"])}</p>
     <ul class="deliver">{dl}</ul>
-    <a class="btn btn-primary" href="/work-with-me/?service={x["key"]}">{E(s["enquire"])}</a>
+    <div class="btn-row"><a class="btn btn-primary" href="/work-with-me/?service={x["key"]}">{E(s["enquire"])}</a><a class="text-link" href="/portfolio/#{x.get("exampleGroup","beauty")}">{E(s.get("exampleLabel","See examples"))}</a></div>
   </div>
 </article>'''
     body = f'''
@@ -585,7 +595,19 @@ def page_media_kit():
     path = "/media-kit/"
     trail = [("Home", "/"), ("Media Kit", None)]
     figs = "".join(stat_fig(x) for x in C["stats"]["items"]) + audience_extras()
-    reels = "".join(reel_card(r) for r in C["reels"])
+    _mk = m.get("reels")
+    _rs = [next(r for r in C["reels"] if r["id"] == i) for i in _mk] if _mk else C["reels"]
+    reels = "".join(reel_card(r) for r in _rs)
+    _top = m.get("top") or []
+    _max = max([t["value"] for t in _top], default=1)
+    chart = "".join(
+        f'<div class="chart-row"><span class="chart-name">{E(t["label"])}</span>'
+        f'<span class="chart-bar"><span class="chart-fill" style="width:{round(t["value"]*100/_max,1)}%"></span></span>'
+        f'<span class="chart-val">{E(t["display"])}</span></div>' for t in _top)
+    chart_block = ("" if not _top else
+        f'<div class="kit-chart"><h3 class="display-sm">{E(m.get("topHeading",""))}</h3>'
+        f'<div class="chart" role="img" aria-label="Views for the three reels with confirmed figures">{chart}</div>'
+        f'<p class="fine">{E(m.get("topNote",""))}</p></div>')
     svc = "".join(f'<li><a class="svc-row" href="/services/#{x["key"]}"><span class="svc-n">{i+1:02d}</span><span class="svc-name">{E(x["name"])}</span><span class="svc-arrow" aria-hidden="true">&rarr;</span></a></li>' for i, x in enumerate(C["services"]))
     paras = "".join(f"<p>{E(p)}</p>" for p in C["about"]["bio"])
     body = f'''
@@ -619,6 +641,7 @@ def page_media_kit():
   <div class="wrap">
     <h2 class="display-md group-h">{E(m["workHeading"])}</h2>
     <ul class="work-grid work-grid-3">{reels}</ul>
+    {chart_block}
   </div>
 </section>
 <section class="section">
