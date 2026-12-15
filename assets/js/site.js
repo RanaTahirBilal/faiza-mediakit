@@ -194,8 +194,11 @@
       });
       btn.disabled = true; var label = btn.textContent; btn.textContent = 'Sending';
       statusBox.innerHTML = '';
+      var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 20000);
       fetch(form.getAttribute('data-endpoint'), {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data)
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data), signal: ctl ? ctl.signal : undefined
       }).then(function (res) {
         return res.json().then(function (j) { return { ok: res.ok, j: j }; }, function () { return { ok: false, j: null }; });
       }).then(function (r) {
@@ -205,7 +208,7 @@
         } else { throw new Error('send failed'); }
       }).catch(function () {
         show('bad', 'Your message was not sent.', 'Sorry, the form could not send your message. Please email me directly instead:', true);
-      }).then(function () { btn.disabled = false; btn.textContent = label; });
+      }).then(function () { clearTimeout(timer); btn.disabled = false; btn.textContent = label; });
     });
   }
 })();
