@@ -381,88 +381,48 @@
    "description": "A second frame from the same terrace, in motion."
   },
   {
-   "image": "still",
-   "title": "Editorial still",
+   "image": "travel-6",
+   "title": "Times Square evening",
    "category": "Lifestyle",
-   "format": "Editorial still",
+   "format": "Photography",
    "tags": [
-    "lifestyle",
-    "editorial"
+    "lifestyle"
    ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
+   "group": "lifestyle",
+   "description": "Neon light and a family evening in Midtown."
   },
   {
-   "image": "texture",
-   "title": "Editorial texture",
-   "category": "Skincare",
-   "format": "Editorial still",
-   "tags": [
-    "skincare",
-    "editorial"
-   ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
-  },
-  {
-   "image": "beauty",
-   "title": "Evening glam",
-   "category": "Beauty",
-   "format": "Editorial portrait",
-   "tags": [
-    "beauty",
-    "editorial"
-   ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
-  },
-  {
-   "image": "skincare",
-   "title": "Morning skincare",
-   "category": "Skincare",
-   "format": "Editorial portrait",
-   "tags": [
-    "skincare",
-    "editorial"
-   ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
-  },
-  {
-   "image": "ugc",
-   "title": "Creator at work",
-   "category": "UGC",
-   "format": "Editorial portrait",
-   "tags": [
-    "ugc",
-    "editorial"
-   ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
-  },
-  {
-   "image": "street",
-   "title": "Golden hour street style",
+   "image": "travel-7",
+   "title": "Crossing at night",
    "category": "Lifestyle",
-   "format": "Editorial portrait",
+   "format": "Photography",
    "tags": [
-    "lifestyle",
-    "editorial"
+    "lifestyle"
    ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
+   "group": "lifestyle",
+   "description": "A crosswalk in Times Square after dark."
   },
   {
-   "image": "cafe",
-   "title": "Cafe morning",
+   "image": "travel-8",
+   "title": "Midtown lights",
    "category": "Lifestyle",
-   "format": "Editorial portrait",
+   "format": "Photography",
    "tags": [
-    "lifestyle",
-    "editorial"
+    "lifestyle"
    ],
-   "group": "editorial",
-   "description": "AI assisted editorial image, not client work."
+   "group": "lifestyle",
+   "description": "Standing still in the middle of Broadway."
+  },
+  {
+   "image": "travel-9",
+   "title": "Broadway walk",
+   "category": "Lifestyle",
+   "format": "Photography",
+   "tags": [
+    "lifestyle"
+   ],
+   "group": "lifestyle",
+   "description": "Walking home through the lights."
   }
  ],
  "homePhotos": [
@@ -486,7 +446,7 @@
    "key": "reels",
    "name": "Instagram Reels",
    "path": "influencer",
-   "image": "beauty",
+   "image": "reel-1",
    "short": "Dedicated reels, shot and edited by me and posted to my audience.",
    "deliverables": [
     "Dedicated reels",
@@ -500,7 +460,7 @@
    "key": "stories",
    "name": "Instagram Stories",
    "path": "influencer",
-   "image": "skincare",
+   "image": "reel-3",
    "short": "Story sequences that put your product in front of my audience with a direct route to it.",
    "deliverables": [
     "Product features",
@@ -513,7 +473,7 @@
    "key": "ugc-video",
    "name": "UGC Video",
    "path": "ugc",
-   "image": "ugc",
+   "image": "reel-2",
    "short": "Video made for your own channels. It is not posted on my accounts.",
    "deliverables": [
     "Demonstrations",
@@ -527,7 +487,7 @@
    "key": "ugc-photo",
    "name": "UGC Photography",
    "path": "ugc",
-   "image": "still",
+   "image": "travel-3",
    "short": "Photography for your own channels, styled and lit to feel real and look polished.",
    "deliverables": [
     "Product photography",
@@ -540,7 +500,7 @@
    "key": "partnerships",
    "name": "Brand Partnerships",
    "path": "influencer",
-   "image": "cover",
+   "image": "travel-5",
    "short": "Collaborations built around a shared story, from a single post to an ongoing relationship.",
    "deliverables": [
     "Paid collaborations",
@@ -553,7 +513,7 @@
    "key": "events",
    "name": "Events and Experiences",
    "path": "influencer",
-   "image": "street",
+   "image": "travel-6",
    "short": "Coverage and presence at beauty events, launches and brand experiences.",
    "deliverables": [
     "Beauty events",
@@ -643,9 +603,9 @@
   "groups": {
    "reels": "Reels",
    "lifestyle": "Lifestyle photography",
-   "editorial": "Editorial portraits"
+   "editorial": ""
   },
-  "editorialNote": "These are AI assisted editorial images created with my approval from my own photographs. They are not client work."
+  "editorialNote": ""
  },
  "brandsPage": {
   "seo": {

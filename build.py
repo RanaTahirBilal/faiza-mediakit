@@ -491,6 +491,9 @@ def page_portfolio():
     life = "".join(photo_card(x) for x in C["photos"] if x["group"] == "lifestyle")
     edit = "".join(photo_card(x) for x in C["photos"] if x["group"] == "editorial")
     g = p["groups"]
+    editorial_block = ("" if not edit else
+        f'<div class="pf-group" data-group="editorial"><h2 class="display-sm group-h">{E(g["editorial"])}</h2>'
+        f'<p class="group-note">{E(p["editorialNote"])}</p><ul class="work-grid work-grid-3">{edit}</ul></div>')
     body = f'''
 {inner_head(p["label"], p["h1"], p["intro"], breadcrumb_html(trail))}
 <section class="section tight" data-gallery>
@@ -499,7 +502,7 @@ def page_portfolio():
     <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
     <div class="pf-group" data-group="reels"><h2 class="display-sm group-h">{E(g["reels"])}</h2><ul class="work-grid work-grid-3">{reels}</ul></div>
     <div class="pf-group" data-group="lifestyle"><h2 class="display-sm group-h">{E(g["lifestyle"])}</h2><ul class="work-grid work-grid-3">{life}</ul></div>
-    <div class="pf-group" data-group="editorial"><h2 class="display-sm group-h">{E(g["editorial"])}</h2><p class="group-note">{E(p["editorialNote"])}</p><ul class="work-grid work-grid-3">{edit}</ul></div>
+    {editorial_block}
   </div>
 </section>
 {contact_band(C["home"]["contactHeading"], C["home"]["contactText"], C["home"]["contactCtaPrimary"])}
@@ -595,7 +598,7 @@ def page_media_kit():
       <p class="lede page-intro">{E(m["intro"])}</p>
       <div class="btn-row"><a class="btn btn-primary" href="{SITE["mediaKitPdf"]}" download>{E(m["download"])}</a><a class="btn btn-ghost" href="/work-with-me/">Work With Me</a></div>
     </div>
-    <div class="about-photo"><div class="photo-offset">{pic("cover", "(min-width: 900px) 48vw, 92vw", eager=True)}</div></div>
+    <div class="about-photo"><div class="photo-offset">{pic("travel-2", "(min-width: 900px) 48vw, 92vw", eager=True)}</div></div>
   </div>
 </section>
 <section class="section section-cream">
