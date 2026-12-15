@@ -17,7 +17,8 @@ E = html.escape
 
 # ---------------------------------------------------------------- images
 IMG_NAMES = ["hero", "about", "beauty", "skincare", "ugc", "still", "texture", "cover",
-             "travel-1", "travel-2", "travel-3", "travel-4", "travel-5", "reel-1", "reel-2", "reel-3", "street", "cafe"]
+             "travel-1", "travel-2", "travel-3", "travel-4", "travel-5",
+             "travel-6", "travel-7", "travel-8", "travel-9", "reel-1", "reel-2", "reel-3", "street", "cafe"]
 IMGINFO = {}
 
 
@@ -359,7 +360,7 @@ def page_home():
 
 <section class="section section-cream meet" aria-labelledby="meet-h">
   <div class="wrap meet-grid">
-    <div class="meet-photo reveal">{pic("about", "(min-width: 900px) 40vw, 92vw")}</div>
+    <div class="meet-photo reveal">{pic(C["home"].get("meetImage", "about"), "(min-width: 900px) 40vw, 92vw")}</div>
     <div class="meet-copy reveal">
       <p class="eyebrow">{E(h["meetLabel"])}</p>
       <h2 id="meet-h" class="display-lg">{E(h["meetHeading"])}</h2>
@@ -468,7 +469,7 @@ def page_about():
       <div class="prose lede-prose">{paras}</div>
       <div class="btn-row">{link_btn(a["ctaPrimary"], "primary")}{link_btn(a["ctaSecondary"], "ghost")}</div>
     </div>
-    <div class="about-photo"><div class="photo-offset">{pic("about", "(min-width: 900px) 48vw, 92vw", eager=True)}</div></div>
+    <div class="about-photo"><div class="photo-offset">{pic(C["about"].get("image", "about"), "(min-width: 900px) 48vw, 92vw", eager=True)}</div></div>
   </div>
 </section>
 <section class="section section-cream">
