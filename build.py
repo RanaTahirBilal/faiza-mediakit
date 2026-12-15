@@ -15,6 +15,15 @@ SITE = C["site"]
 BASE = SITE["url"]
 E = html.escape
 
+def _av(p):
+    try:
+        import hashlib
+        return "?v=" + hashlib.sha1(open(p.lstrip("/"), "rb").read()).hexdigest()[:8]
+    except Exception:
+        return ""
+CSS_V = _av("/assets/css/site.css")
+JS_V = _av("/assets/js/site.js")
+
 # ---------------------------------------------------------------- images
 IMG_NAMES = ["hero", "about", "beauty", "skincare", "ugc", "still", "texture", "cover",
              "travel-1", "travel-2", "travel-3", "travel-4", "travel-5",
@@ -222,7 +231,7 @@ def page(path, seo, body, ld=None, ai=True, modal=False, crumbs=None, robots=Non
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/site.css{CSS_V}">
 <script>document.documentElement.className+=' js';</script>
 {ldj}
 </head>
@@ -233,7 +242,7 @@ def page(path, seo, body, ld=None, ai=True, modal=False, crumbs=None, robots=Non
 </main>
 {footer(path, ai)}
 {modal_html() if modal else ""}
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js{JS_V}" defer></script>
 </body>
 </html>
 '''
